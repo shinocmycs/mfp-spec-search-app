@@ -1,0 +1,69 @@
+const state={data:[],byId:new Map(),filtered:[],compare:new Set(JSON.parse(localStorage.getItem('mfpCompare')||'[]')),tenYears:false};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const aliases={
+ 'コニカミノルタ':['コニカ','ミノルタ','konica','minolta'],
+ 'キヤノン':['キャノン','canon'],
+ 'リコー':['ricoh'],
+ '富士フイルムBI':['富士フイルム','富士ゼロックス','ゼロックス','fujifilm','xerox'],
+ 'シャープ':['sharp'], '京セラ':['kyocera'], '東芝テック':['東芝','toshiba'], 'ムラテック':['muratec']
+};
+function norm(s=''){return s.normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—_./・()（）]/g,'');}
+function searchTokens(q){return q.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean).map(norm)}
+function manufacturerText(m){return [m,...(aliases[m]||[])].join(' ')}
+function searchBlob(x){return norm([x.model,x.series,x.manufacturer,manufacturerText(x.manufacturer),x.sourceNote].join(' '))}
+function score(x,q){if(!q)return 0; const n=norm(q), m=norm(x.model), s=norm(x.series), manu=norm(manufacturerText(x.manufacturer)); if(m===n)return 1000;if(m.startsWith(n))return 850;if(m.includes(n))return 700;if(s.startsWith(n)||s.includes(n))return 500;if(manu.includes(n))return 300;return 100;}
+function speed(x){return x.speedColor||x.speedMono||0}
+function releaseKey(x){return (x.releaseDate||'0000-00').replace('-','')}
+function yearsSince(d){if(!d)return null;const [y,m=1]=d.split('-').map(Number), now=new Date();let months=(now.getFullYear()-y)*12+(now.getMonth()+1-m);if(months<0)return null;return {years:Math.floor(months/12),months:months%12}}
+function money(v){return v?`${Number(v).toLocaleString('ja-JP')}円（税別）`:'要確認'}
+function safe(v){return v??'要確認'}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function init(){
+ const res=await fetch('./copiers.json'); state.data=await res.json(); state.byId=new Map(state.data.map(x=>[x.id,x]));
+ state.compare=new Set([...state.compare].filter(id=>state.byId.has(id)).slice(0,4)); saveCompare();
+ const manufacturers=[...new Set(state.data.map(x=>x.manufacturer))].sort();
+ $('#manufacturerFilter').innerHTML='<option value="">全メーカー</option>'+manufacturers.map(x=>`<option>${esc(x)}</option>`).join('');
+ $('#dbCount').textContent=`国内8メーカー・${state.data.length}機種`;
+ bind(); render(); installPWA();
+}
+function bind(){
+ ['searchInput','manufacturerFilter','typeFilter','statusFilter','paperFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener(id==='searchInput'?'input':'change',()=>{if(id==='searchInput')showSuggestions();render()}));
+ $('#searchInput').addEventListener('focus',showSuggestions);
+ document.addEventListener('click',e=>{if(!e.target.closest('.search-panel'))$('#suggestions').classList.add('hidden')});
+ $$('.quick-filters button').forEach(b=>b.onclick=()=>{if(b.dataset.quick==='current'){$('#statusFilter').value='現行';state.tenYears=false}else if(b.dataset.quick==='10years'){state.tenYears=true;$('#statusFilter').value=''}else{$('#searchInput').value='';$('#manufacturerFilter').value='';$('#typeFilter').value='';$('#statusFilter').value='';$('#paperFilter').value='';$('#sortFilter').value='relevance';state.tenYears=false}render()});
+ $('#compareBtn').onclick=openCompare; $$('[data-close]').forEach(b=>b.onclick=()=>$('#'+b.dataset.close).classList.add('hidden'));
+ $('#dismissInstall').onclick=()=>{localStorage.setItem('installHintDismissed','1');$('#installHint').classList.add('hidden')};
+ window.addEventListener('online',updateOnline);window.addEventListener('offline',updateOnline);updateOnline();
+}
+function applyFilters(){
+ const q=$('#searchInput').value, tokens=searchTokens(q), manu=$('#manufacturerFilter').value, type=$('#typeFilter').value,status=$('#statusFilter').value,paper=$('#paperFilter').value;
+ let arr=state.data.filter(x=>{
+  const blob=searchBlob(x); if(tokens.length&&!tokens.every(t=>blob.includes(t)))return false;
+  if(manu&&x.manufacturer!==manu)return false;if(type&&x.colorType!==type)return false;if(status&&x.status!==status)return false;if(paper&&x.maxPaper!==paper)return false;
+  if(state.tenYears){const y=parseInt((x.releaseDate||'0').slice(0,4));if(y<2016)return false} return true;
+ });
+ const sort=$('#sortFilter').value;
+ arr.sort((a,b)=> sort==='newest'?releaseKey(b).localeCompare(releaseKey(a)):sort==='speedAsc'?speed(a)-speed(b):sort==='speedDesc'?speed(b)-speed(a):(score(b,q)-score(a,q)||releaseKey(b).localeCompare(releaseKey(a))));
+ return arr;
+}
+function render(){state.filtered=applyFilters();$('#resultCount').textContent=`${state.filtered.length}機種`;$('#compareCount').textContent=state.compare.size;
+ $('#results').innerHTML=state.filtered.length?state.filtered.map(cardHTML).join(''):'<div class="empty">該当する機種がありません</div>';
+ $$('.machine-card').forEach(c=>c.querySelector('.open-detail').onclick=()=>openDetail(c.dataset.id));
+ $$('.compare-input').forEach(i=>i.onchange=()=>toggleCompare(i.dataset.id,i.checked));
+}
+function cardHTML(x){const age=yearsSince(x.releaseDate);return `<article class="machine-card" data-id="${x.id}"><div><div class="manufacturer">${esc(x.manufacturer)}</div><div class="model">${esc(x.model)}</div><div class="chips"><span class="chip">${esc(x.colorType)}</span><span class="chip">${esc(x.maxPaper)}</span><span class="chip ${x.status==='販売終了'?'old':''}">${esc(x.status)}</span>${x.releaseDate?`<span class="chip">${esc(x.releaseDate)}</span>`:''}${age?`<span class="chip">約${age.years}年${age.months}か月</span>`:''}</div></div><div class="speed">${speed(x)||'—'}<small>枚/分</small></div><div class="card-actions"><button class="text-button open-detail">詳細を見る</button><label class="compare-check"><input class="compare-input" data-id="${x.id}" type="checkbox" ${state.compare.has(x.id)?'checked':''}>比較</label></div></article>`}
+function showSuggestions(){const q=$('#searchInput').value.trim();if(!q){$('#suggestions').classList.add('hidden');return}const items=state.data.filter(x=>searchTokens(q).every(t=>searchBlob(x).includes(t))).sort((a,b)=>score(b,q)-score(a,q)||releaseKey(b).localeCompare(releaseKey(a))).slice(0,5);if(!items.length){$('#suggestions').classList.add('hidden');return}$('#suggestions').innerHTML=items.map(x=>`<div class="suggestion" data-id="${x.id}"><div><strong>${esc(x.model)}</strong><br><small>${esc(x.manufacturer)}</small></div><small>${speed(x)}枚/分</small></div>`).join('');$('#suggestions').classList.remove('hidden');$$('.suggestion').forEach(s=>s.onclick=()=>{const x=state.byId.get(s.dataset.id);$('#searchInput').value=x.model;$('#suggestions').classList.add('hidden');render();openDetail(x.id)})}
+function successorItems(x){return (x.successorIDs||[]).map(id=>state.byId.get(id)).filter(Boolean)}
+function equivalentItems(x){const base=successorItems(x)[0]||x, sp=speed(base);return state.data.filter(y=>y.status==='現行'&&y.manufacturer!==base.manufacturer&&y.colorType===base.colorType&&y.maxPaper===base.maxPaper).map(y=>({...y,_diff:Math.abs(speed(y)-sp)})).sort((a,b)=>a._diff-b._diff||releaseKey(b).localeCompare(releaseKey(a))).slice(0,5)}
+function replacementHTML(y,baseSpeed){const diff=speed(y)-baseSpeed;return `<div class="replacement" data-open-id="${y.id}"><strong>${esc(y.manufacturer)} ${esc(y.model)}</strong><small>${speed(y)}枚/分 ${diff===0?'（同速）':`（${diff>0?'+':''}${diff}枚/分）`} ・ ${esc(y.releaseDate||'発売時期要確認')}</small></div>`}
+function openDetail(id){const x=state.byId.get(id);if(!x)return;const age=yearsSince(x.releaseDate), succ=successorItems(x), equivalents=equivalentItems(x), base=succ[0]||x;
+ const specs=[['発売年月',x.releaseDate||'要確認'],['発売から',age?`約${age.years}年${age.months}か月`:'要確認'],['標準価格',money(x.priceYen)],['カラー速度',x.speedColor?`${x.speedColor}枚/分`:'—'],['モノクロ速度',x.speedMono?`${x.speedMono}枚/分`:'—'],['片面スキャン',x.scanSpeedSimplex?`${x.scanSpeedSimplex}枚/分`:'要確認'],['両面スキャン',x.scanSpeedDuplex?`${x.scanSpeedDuplex}枚/分`:'要確認'],['読取解像度',safe(x.readResolution)],['書込解像度',safe(x.writeResolution)],['メモリ',safe(x.memory)],['ストレージ',safe(x.storage)],['最大給紙',safe(x.maxPaperCapacity)],['寸法',safe(x.dimensions)],['重量',safe(x.weight)],['用紙坪量',safe(x.paperWeight)],['FAX',safe(x.fax)],['無線LAN',safe(x.wirelessLAN)]];
+ $('#detailContent').innerHTML=`<div class="detail-title"><div class="manufacturer">${esc(x.manufacturer)}</div><h2>${esc(x.model)}</h2><p>${esc(x.series||'')}</p></div><div class="status-line"><span class="chip">${esc(x.colorType)}</span><span class="chip">${esc(x.maxPaper)}</span><span class="chip ${x.status==='販売終了'?'old':''}">${esc(x.status)}</span></div><section class="section"><h3>基本スペック</h3><div class="spec-grid">${specs.map(([k,v])=>`<div class="spec"><label>${k}</label><strong>${esc(v)}</strong></div>`).join('')}</div></section>${succ.length?`<section class="section"><h3>現行後継機</h3><div class="replacement-list">${succ.map(y=>replacementHTML(y,speed(x))).join('')}</div></section>`:''}<section class="section"><h3>他メーカー同等クラス</h3><div class="replacement-list">${equivalents.length?equivalents.map(y=>replacementHTML(y,speed(base))).join(''):'候補なし'}</div></section><section class="section"><h3>メーカー公式情報</h3><p>${esc(x.sourceNote||'')}</p>${x.sourceURL?`<a class="source-link" href="${esc(x.sourceURL)}" target="_blank" rel="noopener">公式ページを開く ↗</a>`:''}</section>`;
+ $('#detailModal').classList.remove('hidden');$$('[data-open-id]').forEach(e=>e.onclick=()=>openDetail(e.dataset.openId));}
+function toggleCompare(id,on){if(on&&state.compare.size>=4){alert('比較は最大4機種までです。');render();return}on?state.compare.add(id):state.compare.delete(id);saveCompare();render()}
+function saveCompare(){localStorage.setItem('mfpCompare',JSON.stringify([...state.compare]));$('#compareCount')&&($('#compareCount').textContent=state.compare.size)}
+function openCompare(){const items=[...state.compare].map(id=>state.byId.get(id)).filter(Boolean);if(!items.length){alert('比較したい機種にチェックを入れてください。');return}const rows=[['メーカー',x=>x.manufacturer],['発売年月',x=>x.releaseDate||'要確認'],['価格',x=>money(x.priceYen)],['カラー/モノクロ',x=>x.colorType],['最大用紙',x=>x.maxPaper],['分速',x=>`${speed(x)}枚/分`],['片面スキャン',x=>x.scanSpeedSimplex?`${x.scanSpeedSimplex}枚/分`:'要確認'],['両面スキャン',x=>x.scanSpeedDuplex?`${x.scanSpeedDuplex}枚/分`:'要確認'],['書込解像度',x=>safe(x.writeResolution)],['メモリ',x=>safe(x.memory)],['ストレージ',x=>safe(x.storage)],['FAX',x=>safe(x.fax)],['無線LAN',x=>safe(x.wirelessLAN)]];
+ $('#compareContent').innerHTML=`<div class="compare-wrap"><table class="compare-table"><tr><th>項目</th>${items.map(x=>`<td><strong>${esc(x.model)}</strong><br><button class="remove-compare" data-remove="${x.id}">比較から外す</button></td>`).join('')}</tr>${rows.map(([k,f])=>`<tr><th>${k}</th>${items.map(x=>`<td>${esc(f(x))}</td>`).join('')}</tr>`).join('')}</table></div>`;$('#compareModal').classList.remove('hidden');$$('[data-remove]').forEach(b=>b.onclick=()=>{state.compare.delete(b.dataset.remove);saveCompare();render();openCompare()})}
+function updateOnline(){$('#offlineBadge').classList.toggle('hidden',navigator.onLine)}
+function installPWA(){if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(!standalone&&!localStorage.getItem('installHintDismissed'))setTimeout(()=>$('#installHint').classList.remove('hidden'),1000)}
+init().catch(e=>{$('#results').innerHTML=`<div class="empty">データを読み込めませんでした。<br>${esc(e.message)}</div>`;console.error(e)});
