@@ -1,4 +1,4 @@
-const CACHE = 'mfp-spec-pwa-data-20260821-v6-kyocera';
+const CACHE = 'mfp-spec-v9-complete-20260824';
 const ASSETS = [
   './',
   './index.html',
@@ -29,6 +29,7 @@ self.addEventListener('activate', event => {
 
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
+
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
@@ -41,22 +42,6 @@ self.addEventListener('fetch', event => {
           return response;
         })
         .catch(() => caches.match('./index.html'))
-    );
-    return;
-  }
-
-  // Data file is network-first so updates appear promptly, with offline fallback.
-  if (url.pathname.endsWith('/copiers.json')) {
-    event.respondWith(
-      fetch(event.request, { cache: 'no-store' })
-        .then(response => {
-          if (response && response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then(cache => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => caches.match(event.request))
     );
     return;
   }
