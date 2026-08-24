@@ -1,4 +1,4 @@
-const CACHE = 'mfp-spec-v11-official-pdf-enrichment-20260824';
+const CACHE = 'mfp-spec-v12-official-pdf-enrichment-20260824';
 const ASSETS = [
   './',
   './index.html',

@@ -1,20 +1,22 @@
-MFP Spec Search v11 公式PDF・旧製品仕様補完版
-更新日: 2026-08-24
+MFP Spec Search v12 - Deep Spec Fill
+基準日: 2026-08-24
 
-GitHub Pagesの既存リポジトリで、以下2ファイルを上書きしてください。
-- copiers.json
-- sw.js
+GitHub更新方法:
+1. このZIPを解凍
+2. mfp-spec-search-app の Add file → Upload files
+3. copiers.json と sw.js をアップロード
+4. Commit changes
 
-v10以前から直接v11へ更新可能です。
+v10/v11を飛ばしても、このv12のcopiers.jsonは全機種データを含むため直接更新可能です。
 
-今回の主な更新:
-- キヤノン imageRUNNER ADVANCE C5500/C5500 III系列の公式仕様を補完
-- リコー RICOH MP C6004/C5504/C4504/C3504/C3004系列の公式旧製品仕様を補完
-- 富士フイルムBI ApeosPort-VII C7773/C6673/C5573およびR系列を補完
-- シャープ MX-6171/MX-5171/MX-4171の速度・両面読取速度を補完
-- 京セラ TASKalfa 6053ci〜2553ci系列のメモリ/ストレージ/スキャン/FAX/長尺等を補完
-- 東芝テック e-STUDIO2515AC/3515AC/4515AC/5015ACの公式仕様ガイドから補完
-- 京セラ公式ラインアップに存在しない 6053ci W / 5053ci W / 4053ci W を削除
+今回の重点補完:
+- コニカミノルタ bizhub C368/C308/C258
+- キヤノン imageRUNNER ADVANCE C3500系 / DX C3800系
+- リコー MP Cx004 / IM Cx000
+- 富士フイルムBI ApeosPort-VI / DocuCentre-VI
+- シャープ MX-x661 / BP-60C36/C31
+- 京セラ TASKalfa 52ci/53ci/54ci世代
+- 東芝テック e-STUDIO x528A世代
+- ムラテック MFX-C5280/C5220/C5220K
 
-注意:
-未確認値は推測で埋めていません。
+未確認値は推測で埋めず、公式仕様で確認できた項目だけを更新しています。
