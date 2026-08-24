@@ -23,7 +23,14 @@ async function init(){
  state.compare=new Set([...state.compare].filter(id=>state.byId.has(id)).slice(0,4)); saveCompare();
  const manufacturers=[...new Set(state.data.map(x=>x.manufacturer))].sort();
  $('#manufacturerFilter').innerHTML='<option value="">全メーカー</option>'+manufacturers.map(x=>`<option>${esc(x)}</option>`).join('');
- $('#dbCount').textContent=`国内8メーカー・${state.data.length}機種`;
+ const comps=state.data.map(x=>Number(x.completenessPercent||0));
+ const avgComp=comps.length?Math.round(comps.reduce((a,b)=>a+b,0)/comps.length):0;
+ $('#dbCount').textContent=`国内8メーカー・${state.data.length}機種・平均充足率 ${avgComp}%（公式確認ベース）`;
+ const q=document.createElement('details'); q.className='quality-summary';
+ const bands={p90:comps.filter(v=>v>=90).length,p80:comps.filter(v=>v>=80&&v<90).length,p70:comps.filter(v=>v>=70&&v<80).length,low:comps.filter(v=>v<70).length};
+ const ms=[...new Set(state.data.map(x=>x.manufacturer))].sort().map(m=>{const a=state.data.filter(x=>x.manufacturer===m).map(x=>Number(x.completenessPercent||0));return `${m} ${Math.round(a.reduce((s,v)=>s+v,0)/a.length)}%`;}).join(' / ');
+ q.innerHTML=`<summary>データ品質を見る</summary><div style="font-size:.82rem;line-height:1.65;margin-top:.4rem">90%以上 ${bands.p90}機種 / 80–89% ${bands.p80}機種 / 70–79% ${bands.p70}機種 / 70%未満 ${bands.low}機種<br>${ms}<br><small>公式資料で確認できない項目は未確認のまま残しています。</small></div>`;
+ $('#dbCount').after(q);
  bind(); render(); installPWA();
 }
 function bind(){
