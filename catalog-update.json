@@ -1,0 +1,163 @@
+{
+  "checkedAt": "2026-12-20T02:22:59+00:00",
+  "sources": [
+    {
+      "manufacturer": "コニカミノルタ",
+      "url": "https://www.konicaminolta.jp/business/products/copiers/color/",
+      "count": 11,
+      "error": null
+    },
+    {
+      "manufacturer": "コニカミノルタ",
+      "url": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+      "count": 13,
+      "error": null
+    },
+    {
+      "manufacturer": "キヤノン",
+      "url": "https://canon.jp/biz/product/printer/office-mfp/lineup/color",
+      "count": 21,
+      "error": null
+    },
+    {
+      "manufacturer": "キヤノン",
+      "url": "https://canon.jp/biz/product/printer/office-mfp/lineup/mono",
+      "count": 18,
+      "error": null
+    },
+    {
+      "manufacturer": "リコー",
+      "url": "https://www.ricoh.co.jp/products/maker/ricoh/multi-function-printer",
+      "count": 34,
+      "error": null
+    },
+    {
+      "manufacturer": "富士フイルムBI",
+      "url": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+      "count": 49,
+      "error": null
+    },
+    {
+      "manufacturer": "シャープ",
+      "url": "https://jp.sharp/business/print/",
+      "count": 48,
+      "error": null
+    },
+    {
+      "manufacturer": "京セラ",
+      "url": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+      "count": 39,
+      "error": null
+    },
+    {
+      "manufacturer": "京セラ",
+      "url": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+      "count": 27,
+      "error": null
+    },
+    {
+      "manufacturer": "東芝テック",
+      "url": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+      "count": 27,
+      "error": null
+    },
+    {
+      "manufacturer": "ムラテック",
+      "url": "https://www.muratec.jp/ce/products/",
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "added": [
+    "コニカミノルタ bizhub 258i",
+    "コニカミノルタ bizhub 308i",
+    "コニカミノルタ bizhub C4051i",
+    "シャープ BP-32M28",
+    "シャープ BP-32M31",
+    "シャープ BP-32M31L",
+    "シャープ BP-32M35",
+    "リコー RICOH IM C2011",
+    "京セラ TASKalfa MZ10500i",
+    "京セラ TASKalfa MZ4001ci/A",
+    "京セラ TASKalfa MZ5001ci/A",
+    "京セラ TASKalfa MZ5001i/A",
+    "京セラ TASKalfa MZ6001ci/A",
+    "京セラ TASKalfa MZ6001i/A",
+    "京セラ TASKalfa MZ7001ci/A",
+    "京セラ TASKalfa MZ7001i/A",
+    "京セラ TASKalfa MZ7500ci",
+    "京セラ TASKalfa MZ7500i",
+    "京セラ TASKalfa MZ8500ci",
+    "京セラ TASKalfa MZ8500i",
+    "京セラ TASKalfa MZ9500i",
+    "富士フイルムBI Apeos C2060",
+    "富士フイルムBI Apeos C2360",
+    "富士フイルムBI Apeos C2570",
+    "富士フイルムBI Apeos C2572",
+    "富士フイルムBI Apeos C3070",
+    "富士フイルムBI Apeos C3530",
+    "富士フイルムBI Apeos C3570",
+    "富士フイルムBI Apeos C3572",
+    "富士フイルムBI Apeos C4030",
+    "富士フイルムBI Apeos C4570",
+    "富士フイルムBI Apeos C4572",
+    "富士フイルムBI Apeos C5240",
+    "富士フイルムBI Apeos C5570",
+    "富士フイルムBI Apeos C5572",
+    "富士フイルムBI Apeos C6570",
+    "富士フイルムBI Apeos C6572",
+    "富士フイルムBI Apeos C7070",
+    "富士フイルムBI Apeos C7072",
+    "富士フイルムBI ApeosPort 3410SD",
+    "富士フイルムBI ApeosPort C2410SD",
+    "東芝テック e-STUDIO 2031AC",
+    "東芝テック e-STUDIO 2535AC",
+    "東芝テック e-STUDIO 2538A",
+    "東芝テック e-STUDIO 3535AC",
+    "東芝テック e-STUDIO 3538A",
+    "東芝テック e-STUDIO 4535AC",
+    "東芝テック e-STUDIO 4538A",
+    "東芝テック e-STUDIO 5535AC",
+    "東芝テック e-STUDIO 5538A",
+    "東芝テック e-STUDIO 6537AC",
+    "東芝テック e-STUDIO 6539A",
+    "東芝テック e-STUDIO 7537AC",
+    "東芝テック e-STUDIO 9039A"
+  ],
+  "updated": [
+    "シャープ BP-22C20",
+    "シャープ BP-30M28",
+    "シャープ BP-30M31",
+    "シャープ BP-30M31L",
+    "シャープ BP-30M35",
+    "シャープ BP-41C26",
+    "シャープ BP-41C36",
+    "シャープ BP-51C45",
+    "シャープ BP-51C55",
+    "シャープ BP-51C65",
+    "シャープ BP-61C26",
+    "シャープ BP-61C31",
+    "シャープ BP-61C36",
+    "シャープ BP-70M75",
+    "シャープ BP-70M90",
+    "シャープ BP-71C26",
+    "シャープ BP-71C36",
+    "シャープ BP-71C45",
+    "シャープ BP-71C55",
+    "シャープ BP-71C65",
+    "シャープ BP-71M45",
+    "シャープ BP-71M55",
+    "シャープ BP-71M65",
+    "シャープ BP-80C80",
+    "シャープ BP-C131WD",
+    "シャープ BP-C533WD",
+    "シャープ BP-C533WR",
+    "シャープ MX-8081",
+    "シャープ MX-M1056",
+    "シャープ MX-M1206",
+    "京セラ TASKalfa MA3500ci",
+    "京セラ ECOSYS MA3500cifx"
+  ],
+  "ambiguous": [],
+  "total": 629
+}

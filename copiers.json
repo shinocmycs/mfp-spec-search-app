@@ -19633,7 +19633,7 @@
     "model": "BP-22C20",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 1200000,
+    "priceYen": 1320000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 20,
@@ -19654,9 +19654,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式コンパクトカラー複合機仕様。",
-    "currentPriceYen": 1200000,
+    "currentPriceYen": 1320000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約8～10秒",
     "firstCopyMono": "約6～8秒",
     "warmupTime": "約20～30秒",
@@ -19682,7 +19682,13 @@
       "longPaper",
       "scanSpeedDuplex"
     ],
-    "completenessPercent": 61
+    "completenessPercent": 61,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp30c25",
@@ -19752,7 +19758,7 @@
     "model": "BP-30M28",
     "series": "BP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 1460000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -19773,9 +19779,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/mono/bp-30m35/spec.html",
     "sourceNote": "シャープ公式仕様。4GB/SSD128GB、標準1,200枚、最大2,300枚、FAX標準、無線LANOP、スキャン片面60/両面23面/分。",
-    "currentPriceYen": null,
+    "currentPriceYen": 1460000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "4.3秒",
     "warmupTime": "19秒",
@@ -19807,7 +19813,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-30m31",
@@ -19815,7 +19827,7 @@
     "model": "BP-30M31",
     "series": "BP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 1710000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -19836,9 +19848,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/mono/bp-30m35/spec.html",
     "sourceNote": "シャープ公式仕様。4GB/SSD128GB、標準1,200枚、最大2,300枚、FAX標準、無線LANOP、スキャン片面60/両面23面/分。",
-    "currentPriceYen": null,
+    "currentPriceYen": 1710000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "4.3秒",
     "warmupTime": "19秒",
@@ -19870,7 +19882,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-30m31l",
@@ -19878,7 +19896,7 @@
     "model": "BP-30M31L",
     "series": "BP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 1160000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -19899,9 +19917,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/download/catalogue.html",
     "sourceNote": "シャープ公式カタログダウンロード現行一覧で確認。",
-    "currentPriceYen": null,
+    "currentPriceYen": 1160000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": null,
     "warmupTime": null,
@@ -19916,7 +19934,13 @@
       "speedMono",
       "firstCopyColor"
     ],
-    "completenessPercent": 13
+    "completenessPercent": 13,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-30m35",
@@ -19924,7 +19948,7 @@
     "model": "BP-30M35",
     "series": "BP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 1910000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -19945,9 +19969,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/mono/bp-30m35/spec.html",
     "sourceNote": "シャープ公式仕様。4GB/SSD128GB、標準1,200枚、最大2,300枚、FAX標準、無線LANOP、スキャン片面60/両面23面/分。",
-    "currentPriceYen": null,
+    "currentPriceYen": 1910000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "4.0秒",
     "warmupTime": "20秒",
@@ -19979,7 +20003,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-40c26",
@@ -20113,7 +20143,7 @@
     "model": "BP-41C26",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 1510000,
+    "priceYen": 1660000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 26,
@@ -20134,9 +20164,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 1510000,
+    "currentPriceYen": 1660000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20168,7 +20198,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp41c36",
@@ -20176,7 +20212,7 @@
     "model": "BP-41C36",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2090000,
+    "priceYen": 2300000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 36,
@@ -20197,9 +20233,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 2090000,
+    "currentPriceYen": 2300000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20231,7 +20267,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-50c45",
@@ -20428,7 +20470,7 @@
     "model": "BP-51C45",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2250000,
+    "priceYen": 2480000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 45,
@@ -20449,9 +20491,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 2250000,
+    "currentPriceYen": 2480000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20483,7 +20525,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp51c55",
@@ -20491,7 +20539,7 @@
     "model": "BP-51C55",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2490000,
+    "priceYen": 2740000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 55,
@@ -20512,9 +20560,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 2490000,
+    "currentPriceYen": 2740000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20546,7 +20594,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp51c65",
@@ -20554,7 +20608,7 @@
     "model": "BP-51C65",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2730000,
+    "priceYen": 3000000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 65,
@@ -20575,9 +20629,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 2730000,
+    "currentPriceYen": 3000000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20609,7 +20663,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-60c26",
@@ -20806,7 +20866,7 @@
     "model": "BP-61C26",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 1550000,
+    "priceYen": 1710000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 26,
@@ -20827,9 +20887,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 1550000,
+    "currentPriceYen": 1710000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20861,7 +20921,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp61c31",
@@ -20869,7 +20935,7 @@
     "model": "BP-61C31",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 1710000,
+    "priceYen": 1880000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 31,
@@ -20890,9 +20956,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 1710000,
+    "currentPriceYen": 1880000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20924,7 +20990,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp-61c36",
@@ -20932,7 +21004,7 @@
     "model": "BP-61C36",
     "series": "BPシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2130000,
+    "priceYen": 2350000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 36,
@@ -20953,9 +21025,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式該当シリーズ（物理/起動/FCOT/長尺補完）。",
-    "currentPriceYen": 2130000,
+    "currentPriceYen": 2350000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約5～8秒",
     "firstCopyMono": "約4～6秒",
     "warmupTime": "約16～20秒",
@@ -20987,7 +21059,13 @@
       "firstCopyColor",
       "longPaper"
     ],
-    "completenessPercent": 87
+    "completenessPercent": 87,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-70c26",
@@ -21437,7 +21515,7 @@
     "model": "BP-70M75",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": 3853000,
+    "priceYen": 4240000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -21458,9 +21536,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式BPモノクロ高性能シリーズ。",
-    "currentPriceYen": 3853000,
+    "currentPriceYen": 4240000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約3～4秒",
     "warmupTime": "約14～30秒",
@@ -21488,7 +21566,13 @@
       "longPaper",
       "maxPaperCapacity"
     ],
-    "completenessPercent": 70
+    "completenessPercent": 70,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp-70m90",
@@ -21496,7 +21580,7 @@
     "model": "BP-70M90",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": 4945000,
+    "priceYen": 5440000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -21517,9 +21601,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式BPモノクロ高性能シリーズ。",
-    "currentPriceYen": 4945000,
+    "currentPriceYen": 5440000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約3～4秒",
     "warmupTime": "約14～30秒",
@@ -21547,7 +21631,13 @@
       "longPaper",
       "maxPaperCapacity"
     ],
-    "completenessPercent": 70
+    "completenessPercent": 70,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp71c26",
@@ -21555,7 +21645,7 @@
     "model": "BP-71C26",
     "series": "BP-71Cシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 1730000,
+    "priceYen": 1900000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 26,
@@ -21576,9 +21666,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/color/bp-71c65/spec.html",
     "sourceNote": "2025年10月23日発売。価格は発売時の希望小売価格（税別）",
-    "currentPriceYen": 1730000,
+    "currentPriceYen": 1900000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "7.6秒",
     "firstCopyMono": "6.5秒",
     "warmupTime": "16秒",
@@ -21612,7 +21702,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 96
+    "completenessPercent": 96,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp71c36",
@@ -21620,7 +21716,7 @@
     "model": "BP-71C36",
     "series": "BP-71Cシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2310000,
+    "priceYen": 2540000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 36,
@@ -21641,9 +21737,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/color/bp-71c65/spec.html",
     "sourceNote": "2025年10月23日発売。価格は発売時の希望小売価格（税別）",
-    "currentPriceYen": 2310000,
+    "currentPriceYen": 2540000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "6.5秒",
     "firstCopyMono": "4.6秒",
     "warmupTime": "14秒",
@@ -21677,7 +21773,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 96
+    "completenessPercent": 96,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp71c45",
@@ -21685,7 +21787,7 @@
     "model": "BP-71C45",
     "series": "BP-71Cシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2430000,
+    "priceYen": 2680000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 45,
@@ -21706,9 +21808,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/color/bp-71c65/spec.html",
     "sourceNote": "2025年10月23日発売。価格は発売時の希望小売価格（税別）",
-    "currentPriceYen": 2430000,
+    "currentPriceYen": 2680000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "6.5秒",
     "firstCopyMono": "4.6秒",
     "warmupTime": "14秒",
@@ -21742,7 +21844,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 96
+    "completenessPercent": 96,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp71c55",
@@ -21750,7 +21858,7 @@
     "model": "BP-71C55",
     "series": "BP-71Cシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2670000,
+    "priceYen": 2940000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 55,
@@ -21771,9 +21879,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/color/bp-71c65/spec.html",
     "sourceNote": "2025年10月23日発売。価格は発売時の希望小売価格（税別）",
-    "currentPriceYen": 2670000,
+    "currentPriceYen": 2940000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "4.8秒",
     "firstCopyMono": "3.7秒",
     "warmupTime": "13秒",
@@ -21807,7 +21915,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 96
+    "completenessPercent": 96,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp71c65",
@@ -21815,7 +21929,7 @@
     "model": "BP-71C65",
     "series": "BP-71Cシリーズ",
     "releaseDate": "2025-10",
-    "priceYen": 2910000,
+    "priceYen": 3200000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 65,
@@ -21836,9 +21950,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/newmodel/color/bp-71c65/spec.html",
     "sourceNote": "2025年10月23日発売。価格は発売時の希望小売価格（税別）",
-    "currentPriceYen": 2910000,
+    "currentPriceYen": 3200000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "4.8秒",
     "firstCopyMono": "3.7秒",
     "warmupTime": "13秒",
@@ -21872,7 +21986,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 96
+    "completenessPercent": 96,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp-71m45",
@@ -21880,7 +22000,7 @@
     "model": "BP-71M45",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": 1900000,
+    "priceYen": 2090000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -21901,9 +22021,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式BPモノクロ高性能シリーズ。",
-    "currentPriceYen": 1900000,
+    "currentPriceYen": 2090000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約3～4秒",
     "warmupTime": "約14～30秒",
@@ -21938,7 +22058,13 @@
       "firstCopyMono",
       "longPaper"
     ],
-    "completenessPercent": 100
+    "completenessPercent": 100,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp-71m55",
@@ -21946,7 +22072,7 @@
     "model": "BP-71M55",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": 2200000,
+    "priceYen": 2420000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -21967,9 +22093,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式BPモノクロ高性能シリーズ。",
-    "currentPriceYen": 2200000,
+    "currentPriceYen": 2420000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約3～4秒",
     "warmupTime": "約14～30秒",
@@ -22004,7 +22130,13 @@
       "firstCopyMono",
       "longPaper"
     ],
-    "completenessPercent": 100
+    "completenessPercent": 100,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp-71m65",
@@ -22012,7 +22144,7 @@
     "model": "BP-71M65",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": 2500000,
+    "priceYen": 2750000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -22033,9 +22165,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式BPモノクロ高性能シリーズ。",
-    "currentPriceYen": 2500000,
+    "currentPriceYen": 2750000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約3～4秒",
     "warmupTime": "約14～30秒",
@@ -22070,7 +22202,13 @@
       "firstCopyMono",
       "longPaper"
     ],
-    "completenessPercent": 100
+    "completenessPercent": 100,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-bp80c80",
@@ -22078,11 +22216,11 @@
     "model": "BP-80C80",
     "series": "BPシリーズ",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 6160000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 80,
-    "speedMono": 80,
+    "speedMono": 81,
     "scanSpeedSimplex": 100,
     "scanSpeedDuplex": 200,
     "readResolution": "600×600 dpi",
@@ -22099,9 +22237,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式高速カラー複合機仕様。",
-    "currentPriceYen": null,
+    "currentPriceYen": 6160000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約6秒前後",
     "firstCopyMono": "約4秒前後",
     "warmupTime": "約30～90秒",
@@ -22134,7 +22272,14 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 91
+    "completenessPercent": 91,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-c131wd",
@@ -22142,7 +22287,7 @@
     "model": "BP-C131WD",
     "series": "SHARP MFP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 880000,
     "colorType": "カラー",
     "maxPaper": "A4",
     "speedColor": 31,
@@ -22163,9 +22308,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式コンパクトカラー複合機仕様。",
-    "currentPriceYen": null,
+    "currentPriceYen": 880000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約8～10秒",
     "firstCopyMono": "約6～8秒",
     "warmupTime": "約20～30秒",
@@ -22196,7 +22341,13 @@
       "longPaper",
       "scanSpeedDuplex"
     ],
-    "completenessPercent": 83
+    "completenessPercent": 83,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-c533wd",
@@ -22204,11 +22355,11 @@
     "model": "BP-C533WD",
     "series": "SHARP MFP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 1540000,
     "colorType": "カラー",
     "maxPaper": "A4",
-    "speedColor": 53,
-    "speedMono": 53,
+    "speedColor": 33,
+    "speedMono": 33,
     "scanSpeedSimplex": null,
     "scanSpeedDuplex": "反転/同時読取（モデル別）",
     "readResolution": "600×600dpi",
@@ -22225,9 +22376,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式コンパクトカラー複合機仕様。",
-    "currentPriceYen": null,
+    "currentPriceYen": 1540000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約8～10秒",
     "firstCopyMono": "約6～8秒",
     "warmupTime": "約20～30秒",
@@ -22258,7 +22409,15 @@
       "longPaper",
       "scanSpeedDuplex"
     ],
-    "completenessPercent": 83
+    "completenessPercent": 83,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "speedColor": "https://jp.sharp/business/print/",
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-bp-c533wr",
@@ -22266,11 +22425,11 @@
     "model": "BP-C533WR",
     "series": "SHARP MFP",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 1400000,
     "colorType": "カラー",
     "maxPaper": "A4",
-    "speedColor": 53,
-    "speedMono": 53,
+    "speedColor": 33,
+    "speedMono": 33,
     "scanSpeedSimplex": null,
     "scanSpeedDuplex": "反転/同時読取（モデル別）",
     "readResolution": "600×600dpi",
@@ -22287,9 +22446,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式コンパクトカラー複合機仕様。",
-    "currentPriceYen": null,
+    "currentPriceYen": 1400000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約8～10秒",
     "firstCopyMono": "約6～8秒",
     "warmupTime": "約20～30秒",
@@ -22320,7 +22479,15 @@
       "longPaper",
       "scanSpeedDuplex"
     ],
-    "completenessPercent": 83
+    "completenessPercent": 83,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "speedColor": "https://jp.sharp/business/print/",
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "dx-20c20",
@@ -24025,7 +24192,7 @@
     "model": "MX-8081",
     "series": "MX",
     "releaseDate": null,
-    "priceYen": null,
+    "priceYen": 4761000,
     "colorType": "カラー",
     "maxPaper": "A3",
     "speedColor": 80,
@@ -24046,9 +24213,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/",
     "sourceNote": "シャープ公式高速カラー複合機仕様。",
-    "currentPriceYen": null,
+    "currentPriceYen": 4761000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約6秒前後",
     "firstCopyMono": "約4秒前後",
     "warmupTime": "約30～90秒",
@@ -24081,7 +24248,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 91
+    "completenessPercent": 91,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-mx-m1056",
@@ -24089,7 +24262,7 @@
     "model": "MX-M1056",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": null,
+    "priceYen": 6450000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -24110,9 +24283,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/oldmodel/",
     "sourceNote": "シャープ公式MX-M1206/M1056高速モノクロ仕様。",
-    "currentPriceYen": null,
+    "currentPriceYen": 6450000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約4秒台",
     "warmupTime": "約3～5分",
@@ -24146,7 +24319,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 96
+    "completenessPercent": 96,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "sharp-mx-m1206",
@@ -24154,7 +24333,7 @@
     "model": "MX-M1206",
     "series": "BP / MX",
     "releaseDate": "2025-10",
-    "priceYen": 7015000,
+    "priceYen": 7720000,
     "colorType": "モノクロ",
     "maxPaper": "A3",
     "speedColor": "非該当",
@@ -24175,9 +24354,9 @@
     "successorIDs": [],
     "sourceURL": "https://www.sharp.co.jp/business/print/oldmodel/",
     "sourceNote": "シャープ公式MX-M1206/M1056高速モノクロ仕様。",
-    "currentPriceYen": 7015000,
+    "currentPriceYen": 7720000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "非該当",
     "firstCopyMono": "約4秒台",
     "warmupTime": "約3～5分",
@@ -24212,7 +24391,13 @@
       "envelope",
       "maxPowerConsumption"
     ],
-    "completenessPercent": 100
+    "completenessPercent": 100,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://jp.sharp/business/print/"
+      }
+    }
   },
   {
     "id": "-mx-m3531",
@@ -25221,7 +25406,7 @@
     "model": "ECOSYS MA3500cifx",
     "series": "ECOSYS MA3500cifx",
     "releaseDate": "2024-12",
-    "priceYen": 560000,
+    "priceYen": 600000,
     "colorType": "カラー",
     "maxPaper": "A4",
     "speedColor": 35,
@@ -25242,9 +25427,9 @@
     "wirelessLAN": "オプション",
     "status": "現行",
     "successorIDs": [],
-    "currentPriceYen": 560000,
+    "currentPriceYen": 600000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約8～12秒（カラー機）",
     "firstCopyMono": "約6～9秒",
     "warmupTime": "約20～30秒",
@@ -25277,7 +25462,13 @@
       "scanSpeedSimplex",
       "scanSpeedDuplex"
     ],
-    "completenessPercent": 91
+    "completenessPercent": 91,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    }
   },
   {
     "id": "kyo-ecosys-ma4000wfx",
@@ -28863,7 +29054,7 @@
     "model": "TASKalfa MA3500ci",
     "series": "TASKalfa MA3500ci",
     "releaseDate": "2024-12",
-    "priceYen": 700000,
+    "priceYen": 749000,
     "colorType": "カラー",
     "maxPaper": "A4",
     "speedColor": 35,
@@ -28884,9 +29075,9 @@
     "wirelessLAN": "オプション",
     "status": "現行",
     "successorIDs": [],
-    "currentPriceYen": 700000,
+    "currentPriceYen": 749000,
     "launchPriceYen": null,
-    "priceAsOf": null,
+    "priceAsOf": "2026-12-20",
     "firstCopyColor": "約8～12秒（カラー機）",
     "firstCopyMono": "約6～9秒",
     "warmupTime": "約20～30秒",
@@ -28919,7 +29110,13 @@
       "scanSpeedSimplex",
       "scanSpeedDuplex"
     ],
-    "completenessPercent": 91
+    "completenessPercent": 91,
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "priceYen": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    }
   },
   {
     "id": "kyocera-mz2501ci",
@@ -36422,5 +36619,1253 @@
       "maxPaperCapacity"
     ],
     "completenessPercent": 91
+  },
+  {
+    "id": "official-km-bizhub258i",
+    "manufacturer": "コニカミノルタ",
+    "model": "bizhub 258i",
+    "series": "bizhub",
+    "sourceURL": "https://www.konicaminolta.jp/business/products/copiers/bw/bizhub-308i-258i/index.html",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "maxPaper": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "speedColor": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "speedMono": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "priceYen": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 25,
+    "priceYen": 941000,
+    "currentPriceYen": 941000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-km-bizhub308i",
+    "manufacturer": "コニカミノルタ",
+    "model": "bizhub 308i",
+    "series": "bizhub",
+    "sourceURL": "https://www.konicaminolta.jp/business/products/copiers/bw/bizhub-308i-258i/index.html",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "maxPaper": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "speedColor": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "speedMono": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html",
+        "priceYen": "https://www.konicaminolta.jp/business/products/copiers/bw/index.html"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 30,
+    "priceYen": 1059000,
+    "currentPriceYen": 1059000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-km-bizhubc4051i",
+    "manufacturer": "コニカミノルタ",
+    "model": "bizhub C4051i",
+    "series": "bizhub",
+    "sourceURL": "https://www.konicaminolta.jp/business/products/copiers/color/bizhub-c4051i/index.html",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.konicaminolta.jp/business/products/copiers/color/",
+        "maxPaper": "https://www.konicaminolta.jp/business/products/copiers/color/",
+        "speedColor": "https://www.konicaminolta.jp/business/products/copiers/color/",
+        "speedMono": "https://www.konicaminolta.jp/business/products/copiers/color/",
+        "priceYen": "https://www.konicaminolta.jp/business/products/copiers/color/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A4",
+    "speedColor": 40,
+    "speedMono": 40,
+    "priceYen": 855000,
+    "currentPriceYen": 855000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-sharp-bp32m28",
+    "manufacturer": "シャープ",
+    "model": "BP-32M28",
+    "series": "BP",
+    "sourceURL": "https://jp.sharp/business/print/newmodel/mono/bp-32m35/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://jp.sharp/business/print/",
+        "maxPaper": "https://jp.sharp/business/print/",
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/",
+        "status": "https://jp.sharp/business/print/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedMono": 28,
+    "priceYen": 1530000,
+    "status": "現行",
+    "currentPriceYen": 1530000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-sharp-bp32m31",
+    "manufacturer": "シャープ",
+    "model": "BP-32M31",
+    "series": "BP",
+    "sourceURL": "https://jp.sharp/business/print/newmodel/mono/bp-32m35/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://jp.sharp/business/print/",
+        "maxPaper": "https://jp.sharp/business/print/",
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/",
+        "status": "https://jp.sharp/business/print/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedMono": 31,
+    "priceYen": 1790000,
+    "status": "現行",
+    "currentPriceYen": 1790000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-sharp-bp32m31l",
+    "manufacturer": "シャープ",
+    "model": "BP-32M31L",
+    "series": "BP",
+    "sourceURL": "https://jp.sharp/business/print/newmodel/mono/bp-32m31l/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://jp.sharp/business/print/",
+        "maxPaper": "https://jp.sharp/business/print/",
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/",
+        "status": "https://jp.sharp/business/print/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedMono": 31,
+    "priceYen": 1220000,
+    "status": "現行",
+    "currentPriceYen": 1220000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-sharp-bp32m35",
+    "manufacturer": "シャープ",
+    "model": "BP-32M35",
+    "series": "BP",
+    "sourceURL": "https://jp.sharp/business/print/newmodel/mono/bp-32m35/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://jp.sharp/business/print/",
+        "maxPaper": "https://jp.sharp/business/print/",
+        "speedMono": "https://jp.sharp/business/print/",
+        "priceYen": "https://jp.sharp/business/print/",
+        "status": "https://jp.sharp/business/print/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedMono": 35,
+    "priceYen": 2000000,
+    "status": "現行",
+    "currentPriceYen": 2000000,
+    "priceAsOf": "2026-12-20"
+  },
+  {
+    "id": "official-ricoh-imc2011",
+    "manufacturer": "リコー",
+    "model": "RICOH IM C2011",
+    "series": "RICOH IM",
+    "sourceURL": "https://www.ricoh.co.jp/products/list/ricoh-im-c2011",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "status": "https://www.ricoh.co.jp/products/maker/ricoh/multi-function-printer"
+      }
+    },
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz10500i",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ10500i",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz10500i-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 105,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz4001ci-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ4001ci/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001ci_a-series/?product_id=TASKalfa-MZ4001ci_a",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "speedColor": 40,
+    "speedMono": 40,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz5001ci-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ5001ci/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001ci_a-series/?product_id=TASKalfa-MZ5001ci_a",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "speedColor": 50,
+    "speedMono": 50,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz5001i-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ5001i/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001i_a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 50,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz6001ci-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ6001ci/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001ci_a-series/?product_id=TASKalfa-MZ6001ci_a",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "speedColor": 60,
+    "speedMono": 60,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz6001i-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ6001i/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001i_a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 60,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz7001ci-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ7001ci/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001ci_a-series/?product_id=TASKalfa-MZ7001ci_a",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "speedColor": 70,
+    "speedMono": 70,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz7001i-a",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ7001i/A",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz7001i_a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 70,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz7500ci",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ7500ci",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz8500ci-series/?product_id=TASKalfa-mz7500ci",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "speedColor": 70,
+    "speedMono": 75,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz7500i",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ7500i",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz10500i-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 75,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz8500ci",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ8500ci",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz8500ci-series/?product_id=TASKalfa-mz8500ci",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/color-multifunction/"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "speedColor": 75,
+    "speedMono": 85,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz8500i",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ8500i",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz10500i-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 85,
+    "status": "現行"
+  },
+  {
+    "id": "official-ky-mz9500i",
+    "manufacturer": "京セラ",
+    "model": "TASKalfa MZ9500i",
+    "series": "TASKalfa",
+    "sourceURL": "https://www.kyoceradocumentsolutions.co.jp/products/mfp/taskalfa-mz10500i-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "maxPaper": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedColor": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "speedMono": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/",
+        "status": "https://www.kyoceradocumentsolutions.co.jp/products/black-and-white-multifunction/"
+      }
+    },
+    "colorType": "モノクロ",
+    "maxPaper": "A3",
+    "speedColor": "非該当",
+    "speedMono": 95,
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc2060",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C2060",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c2360-c2060",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc2360",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C2360",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c2360-c2060",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc2570",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C2570",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc2572",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C2572",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7072-c6572-c5572-c4572-c3572-c2572",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc3070",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C3070",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc3530",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C3530",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c4030-c3530",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A4",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc3570",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C3570",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc3572",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C3572",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7072-c6572-c5572-c4572-c3572-c2572",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc4030",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C4030",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c4030-c3530",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A4",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc4570",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C4570",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc4572",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C4572",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7072-c6572-c5572-c4572-c3572-c2572",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc5240",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C5240",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c5240",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A4",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc5570",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C5570",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc5572",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C5572",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7072-c6572-c5572-c4572-c3572-c2572",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc6570",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C6570",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc6572",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C6572",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7072-c6572-c5572-c4572-c3572-c2572",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc7070",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C7070",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7070-c6570-c5570-c4570-c3570-c3070-c2570",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosc7072",
+    "manufacturer": "富士フイルムBI",
+    "model": "Apeos C7072",
+    "series": "Apeos",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeos-c7072-c6572-c5572-c4572-c3572-c2572",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "maxPaper": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "maxPaper": "A3",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosport3410sd",
+    "manufacturer": "富士フイルムBI",
+    "model": "ApeosPort 3410SD",
+    "series": "ApeosPort",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/monochrome/apeosport-3410sd",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
+  },
+  {
+    "id": "official-fxdata-apeosportc2410sd",
+    "manufacturer": "富士フイルムBI",
+    "model": "ApeosPort C2410SD",
+    "series": "ApeosPort",
+    "sourceURL": "https://www.fujifilm.com/fb/ja/products/multifunction-printers/color/apeosport-c2410sd",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json",
+        "status": "https://asset-fb.fujifilm.com/files/utility/api/product-search/v1/www/fb/ja/business/keyword-data-128.json"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio2031ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 2031AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/2031ac/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio2535ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 2535AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5535ac-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio2538a",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 2538A",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5538a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio3535ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 3535AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5535ac-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio3538a",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 3538A",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5538a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio4535ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 4535AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5535ac-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio4538a",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 4538A",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5538a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio5535ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 5535AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5535ac-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio5538a",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 5538A",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/5538a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio6537ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 6537AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/7537ac-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio6539a",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 6539A",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/9039a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio7537ac",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 7537AC",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/7537ac-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "カラー",
+    "status": "現行"
+  },
+  {
+    "id": "official-toshiba-estudio9039a",
+    "manufacturer": "東芝テック",
+    "model": "e-STUDIO 9039A",
+    "series": "e-STUDIO",
+    "sourceURL": "https://www.toshibatec.co.jp/product/mfp-office/mfp/9039a-series/",
+    "sourceNote": "メーカー公式製品一覧。詳細未確認の仕様は空欄。",
+    "successorIDs": [],
+    "completenessPercent": 0,
+    "verificationStatus": "公式製品一覧で確認",
+    "catalogUpdate": {
+      "at": "2026-12-20T02:22:59+00:00",
+      "fields": {
+        "colorType": "https://www.toshibatec.co.jp/product/mfp-office/mfp/",
+        "status": "https://www.toshibatec.co.jp/product/mfp-office/mfp/"
+      }
+    },
+    "colorType": "モノクロ",
+    "status": "現行"
   }
 ]
