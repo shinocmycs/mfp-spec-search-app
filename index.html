@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="複合機検索">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="apple-touch-icon" href="./icon-180.png">
   <link rel="stylesheet" href="./styles.css">
   <title>複合機スペック検索</title>
 </head>
@@ -59,6 +59,18 @@
       <button data-quick="clear">条件クリア</button>
     </div>
   </section>
+
+  <details id="catalogSync" class="catalog-sync">
+    <summary>機種データの更新</summary>
+    <p>メーカー公式の製品一覧を確認し、取得できた型番を追加・更新します。確認できない項目や旧機種はそのまま残します。</p>
+    <div class="catalog-actions">
+      <a class="catalog-primary" href="https://github.com/shinocmycs/mfp-spec-search-app/actions/workflows/catalog-sync.yml" target="_blank" rel="noopener noreferrer">メーカー公式サイトから更新</a>
+      <button type="button" id="catalogReload">更新結果を読み込む</button>
+    </div>
+    <p>GitHubで「Run workflow」を押すと処理が始まります。完了後、この画面で更新結果を読み込んでください。</p>
+    <p id="catalogStatus" role="status" aria-live="polite"></p>
+    <ul id="catalogSources"></ul>
+  </details>
 
   <div class="result-head">
     <strong id="resultCount"></strong>
