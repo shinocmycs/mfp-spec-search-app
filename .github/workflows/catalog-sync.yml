@@ -1,0 +1,60 @@
+name: メーカー公式サイトから機種を更新
+run-name: 複合機カタログを確認
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'copiers.json'
+      - 'catalog-update.json'
+permissions:
+  contents: read
+concurrency:
+  group: mfp-pages
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 公式製品一覧を取得してデータに反映
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y python3-lxml
+          /usr/bin/python3 -m unittest test_sync_catalog.py
+          /usr/bin/python3 sync_catalog.py --apply > /tmp/catalog-report.json
+          cat /tmp/catalog-report.json
+          git add copiers.json catalog-update.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update from official manufacturer catalogs'
+            git push origin HEAD:main
+          fi
+      - name: 公開用ファイルのみを収集
+        run: |
+          mkdir -p /tmp/mfp-pages
+          cp index.html app.js styles.css copiers.json sw.js manifest.webmanifest icon-*.png /tmp/mfp-pages/
+          if test -f catalog-update.json; then cp catalog-update.json /tmp/mfp-pages/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/mfp-pages
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: GitHub Pagesへ反映
+        id: publish
+        uses: actions/deploy-pages@v4
